@@ -1,5 +1,5 @@
 ### List of Banned Words
-You can view [`profanity.yml`](https://github.com/xqwtxon/ProfanityFilter/blob/main/resources/profanity.yml#L2-L41) for full supported list.
+You can view [`profanity.yml`](https://github.com/ReinfyTeam/ProfanityFilter/blob/main/resources/profanity.yml#L2-L41) for full supported list.
 
 ### Adding Banned Words
 Follow the syntax. You can add more blocked words in `banned-words.yml`

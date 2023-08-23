@@ -1,1 +1,1 @@
-This plugin was made by [@xqwtxon](https://github.com/xqwtxon)
+This plugin was made by [@ReinfyTeam](https://github.com/ReinfyTeam) :heart:
