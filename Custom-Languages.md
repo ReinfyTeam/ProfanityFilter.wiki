@@ -11,4 +11,4 @@ lang: "custom" # here
 It is now located on your `plugin_data/ProfanityFilter/languages/custom.yml`. You can now customize it you want!
 
 ### Global Languages
-You can make [pull request](https://github.com/ReinfyTeam/ProfanityFilter/pulls) to add more global plugin languages. It will automatically review our contributors.
+You can make [pull request](https://github.com/ReinfyTeam/ProfanityFilter/pulls) to add more global plugin languages. It will automatically review our contributors, or use [gitlocalize.com](https://gitlocalize.com/repo/8866) to improve our language files.
