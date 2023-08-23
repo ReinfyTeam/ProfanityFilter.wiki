@@ -7,7 +7,8 @@ This wiki will help you alot of information of configuring this as library or us
 - It's easy to use and easy to configure some settings. You can also create your own plugins using this plugin.
 
 <hr>
-You can read all of them here by clicking each of them to navigate easily within this page.
+**You can read all of them here by clicking each of them to navigate easily within this page.**
+
 ### Developers
 - [Simple Configuring](https://github.com/ReinfyTeam/ProfanityFilter/wiki/Simple-Configuring)
 - [Removing Profanity](https://github.com/ReinfyTeam/ProfanityFilter/wiki/Removing-Profanity)
